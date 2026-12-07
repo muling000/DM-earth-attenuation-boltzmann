@@ -137,7 +137,7 @@ directory. It is the code-release subset:
 
 If you use these codes, cite the associated work ([`CITATION.bib`](CITATION.bib)):
 
-Chuan-Yang Xing and Chen Xia, "Dark Matter Attenuation inside the Earth: A Boltzmann Equation Approach", arXiv:2606.16204.
+Chuan-Yang Xing and Chen Xia, "Dark Matter Attenuation inside the Earth: A Boltzmann Equation Approach", *JHEP* **10** (2026) 077, [doi:10.1007/JHEP10(2026)077](https://doi.org/10.1007/JHEP10(2026)077), [arXiv:2606.16204](https://arxiv.org/abs/2606.16204).
 
 ```bibtex
 @article{Xing:2026bbq,
@@ -146,7 +146,10 @@ Chuan-Yang Xing and Chen Xia, "Dark Matter Attenuation inside the Earth: A Boltz
     eprint = "2606.16204",
     archivePrefix = "arXiv",
     primaryClass = "hep-ph",
-    month = "6",
+    doi = "10.1007/JHEP10(2026)077",
+    journal = "JHEP",
+    volume = "10",
+    pages = "077",
     year = "2026"
 }
 ```
